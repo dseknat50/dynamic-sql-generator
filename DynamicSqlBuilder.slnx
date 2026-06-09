@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DynamicSqlBuilder.App/DynamicSqlBuilder.App.csproj" />
+    <Project Path="src/DynamicSqlBuilder.Core/DynamicSqlBuilder.Core.csproj" />
+  </Folder>
+</Solution>
